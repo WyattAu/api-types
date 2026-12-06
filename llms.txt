@@ -1,0 +1,14 @@
+# api-types
+
+> Standard API response types for Rust: Success, Error, and List wrappers with OpenAPI derives and RFC 7807 Problem Details. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [api-types](https://docs.rs/api-types): v0.1.2, Standard API response types for Rust: Success, Error, and List wrappers with OpenAPI derives and RFC 7807 Problem Details
+
+## Docs
+
+- [api-types site](https://api-types.wyattau.com/)
+- [Source](https://github.com/WyattAu/api-types)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
