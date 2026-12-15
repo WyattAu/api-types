@@ -28,9 +28,17 @@ utoipa = { version = "4", optional = true }
 serde_json = "1"
 proptest = "1"
 criterion = { version = "0.5", features = ["html_reports"] }
+# Serialization format comparison (docs/SERIALIZATION.md). Dev-only: no
+# rkyv/bincode derives on the production types, no API surface change.
+bincode = { version = "2", default-features = false, features = ["std", "serde"] }
+rkyv = "0.8"
 
 [[bench]]
 name = "envelope_bench"
+harness = false
+
+[[bench]]
+name = "serde_formats"
 harness = false
 
 [lints.clippy]
