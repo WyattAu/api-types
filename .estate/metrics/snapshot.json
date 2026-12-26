@@ -1,0 +1,260 @@
+{
+  "data": {
+    "collected_at": "2026-12-26T21:05:10Z",
+    "commit": "6e99633",
+    "families": {
+      "bench": {
+        "data": {
+          "dir": "/home/wyatt/dev/src/github.com/WyattAu/api-types/target/criterion",
+          "source": "target/criterion (existing bench output)",
+          "status": "no-benches"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.bench",
+        "updated_at": "2026-12-26T21:05:09Z",
+        "ver": 1
+      },
+      "cargo": {
+        "data": {
+          "crate": "api-types",
+          "downloads": 787,
+          "downloads_recent": 730,
+          "source": "https://crates.io/crates/api-types",
+          "status": "ok",
+          "version_local": "0.1.2",
+          "version_published": "0.1.2",
+          "workspace_crates": 1
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.cargo",
+        "updated_at": "2026-12-26T21:05:06Z",
+        "ver": 1
+      },
+      "ci": {
+        "data": {
+          "last_failure": {
+            "at": "2026-12-25T07:36:56Z",
+            "workflow": "CI"
+          },
+          "pass_rate": 0.452,
+          "repo": "WyattAu/api-types",
+          "runs_completed": 31,
+          "runs_success": 14,
+          "source": "https://github.com/WyattAu/api-types/actions",
+          "status": "ok",
+          "window_days": 30
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.ci",
+        "updated_at": "2026-12-26T21:05:07Z",
+        "ver": 1
+      },
+      "code": {
+        "data": {
+          "edition": "2024",
+          "features": 4,
+          "files": 10,
+          "lines": 1493,
+          "msrv": "1.85",
+          "source": "source scan + Cargo.toml",
+          "status": "ok",
+          "unsafe_blocks": 1,
+          "unwrap_expect": 38
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.code",
+        "updated_at": "2026-12-26T21:05:09Z",
+        "ver": 1
+      },
+      "competitors": {
+        "data": {
+          "rows": [
+            {
+              "crate": "api-types",
+              "direct_deps": 5,
+              "downloads": 787,
+              "github": "WyattAu/api-types",
+              "license": "MIT",
+              "msrv": "n/a",
+              "no_std_support": false,
+              "open_issues": 4,
+              "stars": 1,
+              "version": "0.1.2",
+              "wasm_support": false
+            }
+          ],
+          "set": [],
+          "source": "crates.io API + GitHub API + raw manifests",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.competitors",
+        "updated_at": "2026-12-26T21:05:09Z",
+        "ver": 1
+      },
+      "docs": {
+        "data": {
+          "by_kind": {},
+          "by_status": {},
+          "registered": 0,
+          "source": "front matter scan (doc-format v1)",
+          "status": "ok",
+          "unregistered": 8
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.docs",
+        "updated_at": "2026-12-26T21:05:09Z",
+        "ver": 1
+      },
+      "git": {
+        "data": {
+          "commits_90d": 16,
+          "contributors": 3,
+          "last_commit_age_days": 0,
+          "source": "git log/shortlog/tag",
+          "status": "ok",
+          "tags": 1
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.git",
+        "updated_at": "2026-12-26T21:05:09Z",
+        "ver": 1
+      },
+      "graph": {
+        "data": {
+          "deps_direct": 10,
+          "duplicate_crates": 3,
+          "duplicates": [
+            {
+              "crate": "getrandom",
+              "versions": 2
+            },
+            {
+              "crate": "r-efi",
+              "versions": 2
+            },
+            {
+              "crate": "syn",
+              "versions": 3
+            }
+          ],
+          "lock_packages": 150,
+          "source": "Cargo.lock",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.graph",
+        "updated_at": "2026-12-26T21:05:09Z",
+        "ver": 1
+      },
+      "platform": {
+        "data": {
+          "async_runtime": "sync",
+          "ci_os_runners": 1,
+          "crate_type": [
+            "lib"
+          ],
+          "edition": "2024",
+          "msrv": "1.85",
+          "no_std": false,
+          "source": "Cargo.toml + source scan + CI config",
+          "status": "ok",
+          "wasm_ci_tested": false
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.platform",
+        "updated_at": "2026-12-26T21:05:09Z",
+        "ver": 1
+      },
+      "security": {
+        "data": {
+          "advisories": [
+            {
+              "id": "RUSTSEC-2026-0649",
+              "package": "serde_json",
+              "title": "Deserializing RawValue from Map skips JSON validation"
+            },
+            {
+              "id": "RUSTSEC-2026-0650",
+              "package": "serde_json",
+              "title": "Parsing Value from untrusted input can overflow stack"
+            },
+            {
+              "id": "RUSTSEC-2026-0659",
+              "package": "serde_json",
+              "title": "Deserialization of `bool` in a map key can produce non-UTF-8 error message"
+            }
+          ],
+          "advisories_open": 3,
+          "source": "cargo audit (api-types)",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.security",
+        "updated_at": "2026-12-26T21:05:09Z",
+        "ver": 1
+      },
+      "size": {
+        "data": {
+          "dir": "/home/wyatt/dev/src/github.com/WyattAu/api-types/target/release",
+          "status": "not-built"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.size",
+        "updated_at": "2026-12-26T21:05:09Z",
+        "ver": 1
+      }
+    },
+    "history": {},
+    "metrics": [
+      {
+        "label": "measured",
+        "name": "cargo.version.published",
+        "source": "https://crates.io/crates/api-types",
+        "unit": "text",
+        "value": "0.1.2"
+      },
+      {
+        "label": "measured",
+        "name": "cargo.downloads",
+        "source": "https://crates.io/crates/api-types",
+        "unit": "count",
+        "value": 787
+      },
+      {
+        "label": "measured",
+        "name": "workspace.crate_count",
+        "source": "cargo metadata",
+        "unit": "count",
+        "value": 1
+      },
+      {
+        "label": "measured",
+        "name": "ci.pass_rate.30d",
+        "source": "https://github.com/WyattAu/api-types/actions",
+        "unit": "ratio",
+        "value": 0.452
+      },
+      {
+        "label": "measured",
+        "name": "ci.runs_completed.30d",
+        "source": "https://github.com/WyattAu/api-types/actions",
+        "unit": "count",
+        "value": 31
+      },
+      {
+        "label": "measured",
+        "name": "security.advisories.open",
+        "source": "cargo audit",
+        "unit": "count",
+        "value": 3
+      }
+    ],
+    "repo": "api-types",
+    "repo_slug": "WyattAu/api-types"
+  },
+  "fmt": "estate.data",
+  "kind": "estate.metrics.snapshot",
+  "updated_at": "2026-12-26T21:05:10Z",
+  "ver": 1
+}
