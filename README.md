@@ -14,10 +14,10 @@ Standard API response types for Rust; Success, Error, and List wrappers with Ope
 <table>
 <tr><th>metric</th><th>value</th><th>Δ</th></tr>
 <tr><td>cargo.version.published</td><td>0.1.2</td><td></td></tr>
-<tr><td>downloads</td><td>881</td><td><sub>=</sub></td></tr>
+<tr><td>downloads</td><td>891</td><td><sub>=</sub></td></tr>
 <tr><td>crate_count</td><td>1</td><td><sub>=</sub></td></tr>
-<tr><td>ci.pass_rate.30d</td><td>40.5 %</td><td><sub>=</sub></td></tr>
-<tr><td>ci.runs_completed.30d</td><td>37</td><td><sub>=</sub></td></tr>
+<tr><td>ci.pass_rate.30d</td><td>41.7 %</td><td><sub>=</sub></td></tr>
+<tr><td>ci.runs_completed.30d</td><td>36</td><td><sub>=</sub></td></tr>
 <tr><td>security.advisories.open</td><td>0</td><td><sub>↓</sub></td></tr>
 <tr><td>advisories vulns</td><td>0</td><td></td></tr>
 <tr><td>advisories warnings</td><td>2</td><td></td></tr>
@@ -51,7 +51,7 @@ Standard API response types for Rust; Success, Error, and List wrappers with Ope
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| api-types | 0.1.2 | 881 | 1 | 4 | n/a | 5 | false | false |
+| api-types | 0.1.2 | 891 | 1 | 4 | n/a | 5 | false | false |
 </details>
 
 ```mermaid
@@ -76,7 +76,7 @@ xychart-beta
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| api-types | 0.1.2 | 881 | 1 | 4 | n/a | 5 | false | false |
+| api-types | 0.1.2 | 891 | 1 | 4 | n/a | 5 | false | false |
 </details>
 <!-- estate-metrics managed: end -->
 
