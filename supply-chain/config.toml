@@ -4,6 +4,9 @@
 [cargo-vet]
 version = "0.10"
 
+[imports.mozilla]
+url = "https://raw.githubusercontent.com/mozilla/supply-chain/main/audits.toml"
+
 [policy.api-types]
 audit-as-crates-io = true
 
@@ -18,10 +21,6 @@ criteria = "safe-to-run"
 [[exemptions.anstyle]]
 version = "1.0.14"
 criteria = "safe-to-run"
-
-[[exemptions.api-types]]
-version = "0.1.1"
-criteria = "safe-to-deploy"
 
 [[exemptions.atomic-waker]]
 version = "1.1.2"
@@ -38,14 +37,6 @@ criteria = "safe-to-deploy"
 [[exemptions.axum-core]]
 version = "0.5.6"
 criteria = "safe-to-deploy"
-
-[[exemptions.bit-set]]
-version = "0.8.0"
-criteria = "safe-to-run"
-
-[[exemptions.bit-vec]]
-version = "0.8.0"
-criteria = "safe-to-run"
 
 [[exemptions.bitflags]]
 version = "2.13.1"
@@ -130,14 +121,6 @@ criteria = "safe-to-run"
 [[exemptions.fastrand]]
 version = "2.5.0"
 criteria = "safe-to-run"
-
-[[exemptions.fnv]]
-version = "1.0.7"
-criteria = "safe-to-run"
-
-[[exemptions.form_urlencoded]]
-version = "1.2.2"
-criteria = "safe-to-deploy"
 
 [[exemptions.futures-channel]]
 version = "0.3.34"
@@ -259,16 +242,8 @@ criteria = "safe-to-run"
 version = "1.21.4"
 criteria = "safe-to-deploy"
 
-[[exemptions.oorandom]]
-version = "11.1.5"
-criteria = "safe-to-run"
-
 [[exemptions.percent-encoding]]
 version = "2.3.2"
-criteria = "safe-to-deploy"
-
-[[exemptions.pin-project-lite]]
-version = "0.2.17"
 criteria = "safe-to-deploy"
 
 [[exemptions.plotters]]
@@ -375,22 +350,6 @@ criteria = "safe-to-deploy"
 version = "1.0.6"
 criteria = "safe-to-run"
 
-[[exemptions.serde]]
-version = "1.0.229"
-criteria = "safe-to-deploy"
-
-[[exemptions.serde_core]]
-version = "1.0.229"
-criteria = "safe-to-deploy"
-
-[[exemptions.serde_derive]]
-version = "1.0.229"
-criteria = "safe-to-deploy"
-
-[[exemptions.serde_json]]
-version = "1.0.151"
-criteria = "safe-to-deploy"
-
 [[exemptions.serde_path_to_error]]
 version = "0.1.20"
 criteria = "safe-to-deploy"
@@ -421,10 +380,6 @@ criteria = "safe-to-deploy"
 
 [[exemptions.syn]]
 version = "3.0.4"
-criteria = "safe-to-deploy"
-
-[[exemptions.sync_wrapper]]
-version = "1.0.2"
 criteria = "safe-to-deploy"
 
 [[exemptions.tempfile]]
